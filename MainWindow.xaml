@@ -1,0 +1,7 @@
+<Window x:Class="BurgerShop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Burger Shop" Width="1100" Height="760"
+        WindowStartupLocation="CenterScreen" Background="#2B1D14">
+    <Grid x:Name="Root" />
+</Window>
